@@ -75,11 +75,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1731533236,
-        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
         "type": "github"
       },
       "original": {
@@ -177,16 +177,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1795887852,
-        "narHash": "sha256-iee3gOyhVfNvvQoscE9Cm6UicCYZcog1+yqfD2+KrEA=",
+        "lastModified": 1796304085,
+        "narHash": "sha256-xkvV9v9Ysk1dbMHMisXshsrMCoXWOVuFS7fYW/FPO2A=",
         "owner": "Fchat-Horizon",
         "repo": "Horizon",
-        "rev": "0b68f13d460cfc214f3a9ced46abb146e2124ce3",
+        "rev": "7fb4701670fd5d107fb0265d1bac5eb028ba1ee2",
         "type": "github"
       },
       "original": {
         "owner": "Fchat-Horizon",
-        "ref": "main",
+        "ref": "development",
         "repo": "Horizon",
         "type": "github"
       }
@@ -215,11 +215,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796303817,
-        "narHash": "sha256-W1FlEyxqEib1ITmvNz2ChVnYuu4pjmbppmjn+yyUREI=",
+        "lastModified": 1796306256,
+        "narHash": "sha256-3lyfrx2rx/6m5t8RONiluJX8yzhsmJ855YMxpbiF7aU=",
         "owner": "noctalia-dev",
         "repo": "luciole",
-        "rev": "bcc4ce8defc95bb2892c0d740362f4a9bae24b25",
+        "rev": "5bc34ea6fa9532b603a89aba64429eddd84999fb",
         "type": "github"
       },
       "original": {
@@ -506,11 +506,11 @@
     },
     "systems": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
         "owner": "nix-systems",
         "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
