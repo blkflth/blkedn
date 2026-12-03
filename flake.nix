@@ -48,7 +48,7 @@
     };
 
     horizon = {
-      url = "github:Fchat-Horizon/Horizon?ref=main";
+      url = "github:Fchat-Horizon/Horizon?ref=development";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     
