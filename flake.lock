@@ -156,11 +156,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796271879,
-        "narHash": "sha256-6Z1TGu7XPMSZEXnRZM9VyoWw6y3qiJp6RNUXbZVXj48=",
+        "lastModified": 1796309565,
+        "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2804134ce5809d705ea299e4f98ad4552b065788",
+        "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
         "type": "github"
       },
       "original": {
@@ -177,16 +177,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796304085,
-        "narHash": "sha256-xkvV9v9Ysk1dbMHMisXshsrMCoXWOVuFS7fYW/FPO2A=",
+        "lastModified": 1796320148,
+        "narHash": "sha256-q2mTnjvTcApmF5TXL45eXlufrNWNLv2OvMT8hxqtWLA=",
         "owner": "Fchat-Horizon",
         "repo": "Horizon",
-        "rev": "7fb4701670fd5d107fb0265d1bac5eb028ba1ee2",
+        "rev": "21d3433c204d730af03968cdb5546c01b66d46ff",
         "type": "github"
       },
       "original": {
         "owner": "Fchat-Horizon",
-        "ref": "development",
+        "ref": "main",
         "repo": "Horizon",
         "type": "github"
       }
@@ -430,11 +430,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1796303835,
-        "narHash": "sha256-3izzw2TxDvuwv5XV2Y8rpxa3mPkuzlRkyRot1wQq0mk=",
+        "lastModified": 1796308885,
+        "narHash": "sha256-AgWh533n5pJnoT09xe73wKRWcVpMvsR3vMveDh0NvDQ=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "2ade1c4a6c1ca9a5e1d526a3b90461afa7817d8c",
+        "rev": "8edd53891a96a290d8ee4a0fc0e9ae610477ccf2",
         "type": "github"
       },
       "original": {
