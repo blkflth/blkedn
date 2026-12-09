@@ -14,9 +14,9 @@
     enable = true;
     interactiveShellInit = "microfetch";
     shellAliases = {
-      build = "nh os switch ~/Nix --impure";
-      update = "nh os switch -u -a ~/Nix --impure";
-      preview = "nh os test -n ~/Nix --impure";
+      build = "nh os switch ~/Nix";
+      update = "nh os switch -u -a ~/Nix";
+      preview = "nh os test -n ~/Nix";
       scrub = "nh clean all --keep-since 7d, --keep 5";
       sweep = "nix-collect-garbage -v";
       assess = "nix-collect-garbage -v --dry-run";
