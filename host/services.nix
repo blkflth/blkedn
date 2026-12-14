@@ -37,7 +37,7 @@
         {
           type = "pipewire";
           name = "PipeWire Output";
-          target "alsa_output.usb-Universal_Audio_Volt_476P_22292056003096-00.analog-surround-40"
+          target = "alsa_output.usb-Universal_Audio_Volt_476P_22292056003096-00.analog-surround-40";
           
         }
       ];
