@@ -30,7 +30,7 @@
   services.mpd = {
     enable  = true;
     settings = {
-      music_directory = ~/SSD1/Music;
+      music_directory = home/jlc/SSD1/Music;
     };
   };
 
