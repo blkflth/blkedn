@@ -30,9 +30,16 @@
   services.mpd = {
     enable  = true;
     user = "jlc";
-    # settings = {
-    #  music_directory = /home/jlc/SSD1/Music;
-    #};
+     settings = {
+      music_directory = /home/jlc/SSD1/Music;
+      playlist_directory = /home/jlc/.mpd/playlists;
+      audio_output = [
+        {
+          type = "pipewire";
+          name = "PipeWire Output";
+        }
+      ];
+    };
   };
 
   # enable OpenGL
