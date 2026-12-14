@@ -29,6 +29,8 @@
   };
   services.mpd = {
     enable  = true;
+    user = "jlc";
+    startWhenNeeded = true;
     settings = {
       music_directory = /home/jlc/SSD1/Music;
     };
