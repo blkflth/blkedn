@@ -74,7 +74,7 @@ in {
     #feishin # Subsonic interface
     inputs.horizon.packages.${system}.horizon-electron #horizon viewer
     # inputs.naviterm.packages.${system}.default # terminal navidrome player
-    rmpc #terminal music player
+    cliamp #terminal music player
     mpv #media player backend
     mpvScripts.mpvacious #adds keybindings for creating Anki cards
     mpvpaper #for video wallpapers
