@@ -27,6 +27,9 @@
     # If you want to use JACK applications, uncomment this
     #jack.enable = true;
   };
+  services.mpd = {
+    enable  = true;
+  };
 
   # enable OpenGL
   hardware.graphics = {
