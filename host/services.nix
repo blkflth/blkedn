@@ -29,6 +29,9 @@
   };
   services.mpd = {
     enable  = true;
+    settings = {
+      music_directory = "~/SSD1/Music";
+    };
   };
 
   # enable OpenGL
