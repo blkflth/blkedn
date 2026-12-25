@@ -7,7 +7,7 @@
     firefox
     protonmail-desktop
     proton-pass
-    proton-vpn
+    # proton-vpn
     vesktop
   ];
 }
