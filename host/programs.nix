@@ -18,7 +18,7 @@ in {
     bluez-headers # bluetooth enabling
     alejandra #nix language formatting
     nix-init #tool of building packages
-    xarchiver #GTK frontend for 7zip
+    #xarchiver #GTK frontend for 7zip
     glibc #c language library
     dosfstools #create and check V/FAT file systems
     gnumake # 'make' commands
