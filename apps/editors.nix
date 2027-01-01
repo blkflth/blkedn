@@ -128,7 +128,7 @@
       yzane.markdown-pdf
       tomoki1207.pdf
       fill-labs.dependi
-      ms-python.python
+      # ms-python.python
       charliermarsh.ruff
       ms-python.vscode-pylance
       njpwerner.autodocstring
