@@ -11,14 +11,12 @@
     };
 
     noctalia = {
-      url = "github:noctalia-dev/noctalia";
-      inputs.nixpkgs.follows = "nixpkgs";
+      url = "github:noctalia-dev/noctalia/cachix";
     };
 
     
     luciole = {
       url = "github:noctalia-dev/luciole";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     vicinae = {
