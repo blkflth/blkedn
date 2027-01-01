@@ -37,12 +37,12 @@ in {
     wget
     curl
     apt
-    cargo
+    #cargo
     pnpm
     nodejs_26
 
     #languages
-    python3
+    #python3
     go
 
     # hardware control
@@ -56,7 +56,7 @@ in {
     xdg-desktop-portal-gtk
     xdg-desktop-portal-xapp
     xwayland-satellite
-    cmatrix
+    #cmatrix
     gpu-screen-recorder #used for Noctalia's inbuilt function
     nirimod
 
@@ -184,7 +184,7 @@ in {
   # Sunshine Game Streaming Server
   services = {
     sunshine = {
-      enable = true;
+      enable = false;
       autoStart = true;
       openFirewall = true;
     };
